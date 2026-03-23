@@ -34,7 +34,7 @@ function Home() {
       <div className="max-w-5xl mx-auto">
         {/* Header */}
         <div className="flex items-center justify-between flex-wrap gap-4 mb-2">
-          <h1 className="text-4xl font-extrabold text-slate-900 tracking-tight">React Mini Projects</h1>
+          <h1 className="text-4xl font-extrabold text-slate-900 tracking-tight">React Lab 4 & 5</h1>
           <div className="bg-slate-900 rounded-xl px-5 py-3 flex flex-col items-end gap-1">
             <span className="text-amber-400 font-bold text-lg leading-tight">Malik Muzammil Arman</span>
             <span className="text-slate-400 text-sm font-medium">CT-23045 &nbsp;|&nbsp; BCIT-SEC A</span>
